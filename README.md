@@ -20,13 +20,13 @@ A simple Generative AI web application built using **LangChain**, **Ollama**, an
 ### 🏠 Home Screen
 
 <p align="center">
-  <img src="Screenshots/main.png" alt="Home Screen" width="900">
+  <img src="Screenshots/main2.png" alt="Home Screen" width="900">
 </p>
 
 ### 🤖 AI Response
 
 <p align="center">
-  <img src="Screenshots/main2.png" alt="AI Response" width="900">
+  <img src="Screenshots/main.png" alt="AI Response" width="900">
 </p>
 
 ---
